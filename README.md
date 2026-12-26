@@ -1,6 +1,7 @@
 # DevDeploy | Week 1
 
-A tiny read-only Express notes service. Notes live in memory and start from the same two examples each time.
+A tiny read-only Express notes service. Notes are stored in
+memory and initialized with three sample notes on startup.
 
 ## Run with Docker
 

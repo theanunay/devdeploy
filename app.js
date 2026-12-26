@@ -1,6 +1,9 @@
 const express = require('express');
 const app = express();
-const notes = ['Check the app locally', 'Compare the container response'];
+const notes = ['Hello, I am Anunay.',
+  'I am learning DevOps',
+  'This is my first internship project.'
+];
 
 app.use((req, res, next) => {
   res.on('finish', () => console.log(req.method, req.path, res.statusCode));
